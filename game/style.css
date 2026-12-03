@@ -1,0 +1,349 @@
+/* Lexicon Heist — vault-night theme, big readable letters for screenshots. */
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+  background: #10182b;
+  color: #f2f5ff;
+  min-height: 100vh;
+}
+
+.topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 14px 28px;
+  background: #0a0f1e;
+  border-bottom: 3px solid #f5c542;
+}
+
+.logo {
+  font-size: 26px;
+  font-weight: 800;
+  letter-spacing: 2px;
+  color: #f5c542;
+}
+
+.hud {
+  display: flex;
+  gap: 14px;
+}
+
+.hud-item {
+  background: #1c2745;
+  border: 2px solid #3d4f80;
+  border-radius: 10px;
+  padding: 6px 14px;
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.hud-item.alarm {
+  border-color: #ff5c5c;
+  color: #ffb3b3;
+}
+
+.hud-item.alarm.urgent {
+  background: #5c1414;
+  color: #ffffff;
+}
+
+main {
+  max-width: 980px;
+  margin: 0 auto;
+  padding: 26px 20px 10px;
+}
+
+.panel {
+  background: #182238;
+  border: 2px solid #3d4f80;
+  border-radius: 16px;
+  padding: 28px 32px;
+  text-align: center;
+}
+
+.game-title {
+  font-size: 52px;
+  margin: 4px 0 8px;
+  letter-spacing: 3px;
+  color: #f5c542;
+}
+
+.tagline {
+  font-size: 21px;
+  margin: 0 0 18px;
+  color: #c9d6ff;
+}
+
+.howto {
+  text-align: left;
+  background: #10182b;
+  border: 2px dashed #f5c542;
+  border-radius: 12px;
+  padding: 16px 22px;
+  margin: 0 auto 20px;
+  max-width: 760px;
+}
+
+.howto h2 {
+  margin: 2px 0 10px;
+  font-size: 22px;
+  color: #f5c542;
+}
+
+.rules-list {
+  margin: 0;
+  padding-left: 22px;
+  font-size: 17px;
+  line-height: 1.55;
+}
+
+.controls-line {
+  margin: 12px 0 2px;
+  font-size: 15px;
+  color: #9fb2e8;
+}
+
+.vault-preview {
+  display: flex;
+  gap: 14px;
+  justify-content: center;
+  margin-bottom: 22px;
+  flex-wrap: wrap;
+}
+
+.vault-card {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  background: #10182b;
+  border: 2px solid #3d4f80;
+  border-radius: 12px;
+  padding: 12px 18px;
+  font-size: 15px;
+}
+
+.vault-word {
+  font-size: 24px;
+  font-weight: 800;
+  letter-spacing: 3px;
+  color: #7ee2a8;
+}
+
+.big-button {
+  font-size: 22px;
+  font-weight: 800;
+  letter-spacing: 1px;
+  padding: 14px 34px;
+  border: none;
+  border-radius: 12px;
+  background: #f5c542;
+  color: #10182b;
+  cursor: pointer;
+}
+
+.big-button:hover {
+  background: #ffd75e;
+}
+
+.vault-title {
+  font-size: 26px;
+  margin: 2px 0 6px;
+  color: #7ee2a8;
+}
+
+.vault-intro {
+  font-size: 17px;
+  color: #c9d6ff;
+  margin: 0 0 4px;
+}
+
+.progress-line {
+  font-size: 16px;
+  font-weight: 700;
+  color: #f5c542;
+  margin: 0 0 14px;
+}
+
+.tiles {
+  display: flex;
+  gap: 8px;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin-bottom: 8px;
+}
+
+.tile {
+  width: 56px;
+  height: 62px;
+  font-size: 30px;
+  font-weight: 800;
+  border-radius: 10px;
+  border: 2px solid #7ee2a8;
+  background: #1e3a2f;
+  color: #ffffff;
+  cursor: pointer;
+}
+
+.tile:hover:not(:disabled) {
+  background: #2b5443;
+}
+
+.tile.gold {
+  border-color: #f5c542;
+  background: #5c4a10;
+  color: #ffe98a;
+}
+
+.tile.spent {
+  border-color: #39415c;
+  background: #141a2c;
+  color: #5a6484;
+  cursor: default;
+}
+
+.gold-note {
+  font-size: 15px;
+  color: #ffe98a;
+  margin: 4px 0 16px;
+}
+
+.clues {
+  text-align: left;
+  max-width: 700px;
+  margin: 0 auto 18px;
+}
+
+.clues h3 {
+  margin: 0 0 10px;
+  font-size: 19px;
+  color: #c9d6ff;
+}
+
+.clue-row {
+  display: flex;
+  gap: 14px;
+  align-items: center;
+  background: #10182b;
+  border: 2px solid #3d4f80;
+  border-radius: 10px;
+  padding: 10px 16px;
+  margin-bottom: 8px;
+  font-size: 18px;
+}
+
+.clue-row.done {
+  border-color: #7ee2a8;
+  background: #14301f;
+}
+
+.clue-mark {
+  font-weight: 800;
+  min-width: 96px;
+}
+
+.clue-text {
+  flex: 1;
+}
+
+.clue-mask {
+  font-weight: 800;
+  letter-spacing: 4px;
+  color: #f5c542;
+}
+
+.guess-row {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin-bottom: 14px;
+}
+
+.guess-input {
+  font-size: 24px;
+  font-weight: 700;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  padding: 10px 16px;
+  border-radius: 10px;
+  border: 2px solid #f5c542;
+  background: #0a0f1e;
+  color: #ffffff;
+  width: 320px;
+  text-align: center;
+  outline: none;
+}
+
+.guess-input:focus {
+  border-color: #7ee2a8;
+  box-shadow: 0 0 0 3px rgba(126, 226, 168, 0.35);
+}
+
+.action-button {
+  font-size: 18px;
+  font-weight: 700;
+  padding: 10px 20px;
+  border-radius: 10px;
+  border: 2px solid #3d4f80;
+  background: #1c2745;
+  color: #f2f5ff;
+  cursor: pointer;
+}
+
+.action-button.steal {
+  background: #f5c542;
+  border-color: #f5c542;
+  color: #10182b;
+}
+
+.message {
+  font-size: 19px;
+  font-weight: 700;
+  min-height: 26px;
+  margin: 6px 0 10px;
+}
+
+.message.good {
+  color: #7ee2a8;
+}
+
+.message.bad {
+  color: #ff8a8a;
+}
+
+.message.warn {
+  color: #ffd75e;
+}
+
+.message.info {
+  color: #c9d6ff;
+}
+
+.final-score {
+  font-size: 34px;
+  font-weight: 800;
+  color: #f5c542;
+  margin: 10px 0 4px;
+}
+
+.rank-line {
+  font-size: 21px;
+  margin: 0 0 14px;
+}
+
+.loot-list {
+  margin-bottom: 20px;
+  font-size: 18px;
+}
+
+.foot {
+  text-align: center;
+  padding: 14px 20px 22px;
+  color: #9fb2e8;
+  font-size: 15px;
+}
